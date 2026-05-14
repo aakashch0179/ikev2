@@ -1,0 +1,22 @@
+PODS:
+  - Flutter (1.0.0)
+  - ikev2 (0.1.0):
+    - Flutter
+
+DEPENDENCIES:
+  - Flutter (from `Flutter`)
+  - ikev2 (from `.symlinks/plugins/ikev2/ios`)
+
+EXTERNAL SOURCES:
+  Flutter:
+    :path: Flutter
+  ikev2:
+    :path: ".symlinks/plugins/ikev2/ios"
+
+SPEC CHECKSUMS:
+  Flutter: cabc95a1d2626b1b06e7179b784ebcf0c0cde467
+  ikev2: 89408a26dc22a46458f5871624dd30a1fe562e9c
+
+PODFILE CHECKSUM: 57c8aed26fba39d3ec9424816221f294a07c58eb
+
+COCOAPODS: 1.16.2

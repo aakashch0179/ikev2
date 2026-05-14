@@ -39,7 +39,7 @@ import java.util.concurrent.Callable;
 
 import androidx.core.content.ContextCompat;
 
-import io.xdea.flutter_vpn.R;
+import com.orban.ikev2_vpn.R;
 
 public class VpnStateService extends Service {
     private final HashSet<VpnStateListener> mListeners = new HashSet<VpnStateListener>();

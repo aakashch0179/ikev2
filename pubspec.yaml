@@ -1,6 +1,6 @@
 name: ikev2
 description: Flutter plugin for IKEv2 VPN protocol support.
-version: 0.0.1
+version: 0.0.2
 homepage: https://orbaninfotech.com
 
 environment:
@@ -37,4 +37,5 @@ flutter:
       android:
         package: com.orban.ikev2_vpn
         pluginClass: FlutterVpnPlugin
-
+      ios:
+        pluginClass: FlutterVpnPlugin
